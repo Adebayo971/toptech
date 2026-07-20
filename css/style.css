@@ -1,0 +1,14 @@
+#boxes .card{
+    min-height: 280px;
+}
+
+#instructors img{
+    width: 100px;
+}
+
+
+@media (min-width:780px){
+    .news-input{
+        width: 50%
+    }
+}
