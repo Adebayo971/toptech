@@ -30,7 +30,7 @@
     ></script>
   </head>
 
-  <body>
+  <body class="py-3">
     <!-- Navbar -->
     <nav class="navbar navbar-expand-md bg-dark navbar-dark fixed-top">
       <div class="container">
@@ -78,7 +78,13 @@
               working on real-life projects.
             </p>
 
-            <button class="btn btn-primary btn-lg">Register Now</button>
+            <button
+              class="btn btn-primary btn-lg"
+              data-bs-toggle="modal"
+              data-bs-target="#registerModal"
+            >
+              Register Now
+            </button>
           </div>
 
           <img
@@ -89,6 +95,92 @@
         </div>
       </div>
     </section>
+
+    <!-- Modal -->
+    <div
+      class="modal fade"
+      id="registerModal"
+      data-bs-backdrop="static"
+      data-bs-keyboard="false"
+      tabindex="-1"
+      aria-labelledby="staticBackdropLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="staticBackdropLabel">
+              Welcome to toptech
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <p class="lead">Kindly fill the form we will get back to you</p>
+
+            <div class="mb-3">
+              <label for="formGroupExampleInput" class="form-label"
+                >First Name</label
+              >
+              <input
+                type="text"
+                class="form-control"
+                id="formGroupExampleInput"
+                placeholder="First name"
+              />
+            </div>
+            <div class="mb-3">
+              <label for="formGroupExampleInput2" class="form-label"
+                >Last name</label
+              >
+              <input
+                type="text"
+                class="form-control"
+                id="formGroupExampleInput2"
+                placeholder="Last name"
+              />
+            </div>
+            <div class="mb-3">
+              <label for="formGroupExampleInput" class="form-label"
+                >Email</label
+              >
+              <input
+                type="email"
+                class="form-control"
+                id="formGroupExampleInput"
+                placeholder="adebatot971@gmail.con"
+              />
+            </div>
+            <div class="mb-3">
+              <label for="formGroupExampleInput2" class="form-label"
+                >phone no</label
+              >
+              <input
+                type="number"
+                class="form-control"
+                id="formGroupExampleInput2"
+                placeholder="+2349028844401"
+              />
+            </div>
+          </div>
+
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+            <button type="button" class="btn btn-primary">Register</button>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <!-- Newsletter -->
     <section class="bg-primary text-light p-5">
@@ -422,11 +514,11 @@
                 <span class="fw-bold">Enrollment phone:</span> enroll@gmail.com
               </li>
               <li class="list-group-item">
-                <span class="fw-bold">Student phone:</span> 09028844401
+                <span class="fw-bold">Toptech phone:</span> 09028844401
               </li>
               <li class="list-group-item">
-                <span class="fw-bold">Student email:</span>
-                adebayot971@gmaiol.com
+                <span class="fw-bold">Toptech email:</span>
+                adebayot971@gmail.com
               </li>
             </ul>
           </div>
